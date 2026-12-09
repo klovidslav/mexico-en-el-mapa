@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explora los 32 estados de México, sus capitales, regiones y riqueza cultural.">
+  <meta name="theme-color" content="#116149">
+  <title>México en el Mapa | Explora México</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <nav><a class="brand" href="#">🇲🇽 México en el Mapa</a><a href="#explorar">Explorar estados</a></nav>
+  <div class="hero-content"><p class="eyebrow">32 estados · Una nación extraordinaria</p>
+    <h1>Conoce México,<br><em>estado por estado.</em></h1>
+    <p>Un recorrido para descubrir la geografía, las capitales y la diversidad cultural de México.</p>
+    <a class="cta" href="#explorar">Comenzar recorrido ↓</a>
+  </div>
+  <div class="sun">MÉXICO</div>
+</header>
+<main>
+  <section class="intro"><p class="eyebrow">Explora y aprende</p><h2>Un país, muchas historias.</h2>
+    <p>Selecciona un estado para conocer su capital, región y un dato que lo hace especial.</p>
+  </section>
+  <section id="explorar" class="explorer">
+    <div class="toolbar"><label for="search">Buscar un estado</label><input id="search" type="search" placeholder="Ej. Oaxaca, Jalisco, Sonora…">
+      <label for="region">Región</label><select id="region"><option value="">Todas las regiones</option><option>Noroeste</option><option>Noreste</option><option>Occidente</option><option>Centro</option><option>Sur</option><option>Sureste</option></select>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p><div id="states" class="grid"></div>
+  </section>
+  <section class="fact"><span>✳</span><div><p class="eyebrow">Dato para recordar</p><h2>La diversidad también es identidad.</h2><p>México reúne desiertos, selvas, montañas, costas y ciudades con historias distintas. Cada estado aporta algo único al país.</p></div></section>
+</main>
+<footer><strong>🇲🇽 México en el Mapa</strong><span>Proyecto educativo independiente · Información general para aprender.</span></footer>
+<dialog id="detail"><button class="close" aria-label="Cerrar">×</button><p class="eyebrow" id="d-region"></p><h2 id="d-name"></h2><p><b>Capital:</b> <span id="d-capital"></span></p><p id="d-fact"></p><p class="note">Contenido introductorio. Consulta fuentes oficiales para datos administrativos o turísticos actualizados.</p></dialog>
+<script src="js/app.js"></script>
+</body></html>
